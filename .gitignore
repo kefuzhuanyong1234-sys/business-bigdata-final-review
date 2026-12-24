@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# WorkBuddy 本地项目数据（记忆、日志等），仅保留在本机
+.workbuddy/
+
+# 临时文件
+*.tmp
+*.bak
+~$*
